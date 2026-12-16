@@ -30,7 +30,8 @@ SkaterProgress does not use:
 The app does not share user data with third parties.
 
 If you contact the developer using "Contact developer" in the app, the email
-includes technical details (app version, Android version and device model) to
+includes technical details (app version, Android version, device model and app
+language) to
 help investigate issues. You can see and remove this text before sending.
 Emails are used only to reply to you.
 
