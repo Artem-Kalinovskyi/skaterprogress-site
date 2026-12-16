@@ -15,6 +15,12 @@ personal data to external servers.
 All data entered into the app (such as athlete profiles, competition results,
 program elements, and scores) is stored locally on the user’s device.
 
+If you add an athlete profile photo, the app keeps a small resized copy of it
+(location and other photo metadata removed) only on your device and in your own
+Android device backup, if enabled. The photo is never sent to us or to third
+parties. The app picks photos through the Android photo picker and does not
+request access to your gallery.
+
 SkaterProgress does not use:
 - advertising SDKs
 - analytics services
@@ -35,4 +41,4 @@ updated accordingly.
 If you have any questions regarding this Privacy Policy, please contact:  
 [skaterprogress.app@gmail.com](mailto:skaterprogress.app@gmail.com)
 
-_Last updated: October 2026_
+_Last updated: December 2026_
