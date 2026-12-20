@@ -21,6 +21,14 @@ Android device backup, if enabled. The photo is never sent to us or to third
 parties. The app picks photos through the Android photo picker and does not
 request access to your gallery.
 
+SkaterProgress Pro is a one-time in-app purchase. Purchases and promo codes are
+processed by Google Play under
+[Google's Privacy Policy](https://policies.google.com/privacy); we do not
+receive or store your payment details. The app only keeps on your device a note
+of whether Pro has been purchased, and checks this with Google Play. Google
+provides us with basic order information (such as order ID, date, country and
+amount) in Google Play Console, which we use only for refunds and support.
+
 SkaterProgress does not use:
 - advertising SDKs
 - analytics services
